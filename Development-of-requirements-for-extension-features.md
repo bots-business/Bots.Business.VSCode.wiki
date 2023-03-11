@@ -1,6 +1,9 @@
 # Summary
 We need to develop requirements for the future development of the extension. This development will be based on the current code.
 
+**Please note!** It is NOT devlopment. It is just tasks descriptions! 
+Our future development will be based on this descriptions!
+
 # Budget
 **200$** initialy. Can be increased in future.
 May be increased in the future
