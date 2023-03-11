@@ -29,11 +29,9 @@ https://github.com/bots-business/Bots.Business.VSCode/issues/new
 See good task description here:
 
 # Current Tasks list
-Task title is bolded - copy it to github issue.
 
-| id | Task                                                      | Description                                                                                                                                                                                                                                                       | Amount | Status |
-|----|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|--------|
-| 1  | [Important] Need to correct the Task List before March 16 | Perhaps you need to add new tasks, or remove something from the current tasks. It is necessary to distribute the budget of  **200 USD**  for all tasks in proportion and depending on the approximate complexity of the work. It needs to be fixed by March 17th. |        | NEW    |
-
-
-New command creation
+| id | Task                                                      | Description                                                                                                                                                                                                                                                       | Amount, USD | Status |
+|----|-----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|--------|
+| 1  | [Important] Need to correct the Task List before March 16 | Perhaps you need to add new tasks, or remove something from the current tasks. It is necessary to distribute the budget of  **200 USD**  for all tasks in proportion and depending on the approximate complexity of the work. It needs to be fixed by March 17th. |             | NEW    |
+| 2  | New command creation                                      | Create new command via VSCode command pallete                                                                                                                                                                                                                     | 0           | DONE   |
+|    |                                                           |                                                                                                                                                                                                                                                                   |             |        |
