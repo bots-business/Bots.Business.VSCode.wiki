@@ -1,0 +1,31 @@
+# Summary
+We need to develop requirements for the future development of the extension. This development will be based on the current code.
+
+# Budget
+200$ initialy. Can be increased in future.
+May be increased in the future
+
+# How to earn money?
+You need to write a task description for future development. (See tasks below)
+This description must contain
+1. short name of the task
+2. full description for development
+3. tests
+
+The description must be in the form of an issue:
+https://github.com/bots-business/Bots.Business.VSCode/issues/new
+
+# Important.
+- work may not be accepted without explanation
+- all task have amount in USD. After accepting the task, you will receive this money
+
+# How to take a task?
+- Create a empty issue with an appropriate title. (Copy the title from the list below)
+- in case of a duplicate, priority will be given to the first user (the one who first created an empty issue)
+- you have three days for this work. After the expiration of this period - the priority is lost
+- You can only do one task. You can create the next task only after accepting the first task
+
+See good task description here:
+
+# Current tasks list
+
