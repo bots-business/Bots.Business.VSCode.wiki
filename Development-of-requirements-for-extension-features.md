@@ -15,6 +15,10 @@ This description must contain
 The description must be in the form of an issue:
 https://github.com/bots-business/Bots.Business.VSCode/issues/new
 
+# Note
+you can use https://www.tablesgenerator.com/markdown_tables for table generations. It is good
+
+
 # Important.
 - work may not be accepted without explanation
 - all task have amount in USD. After accepting the task, you will receive this money
