@@ -2,7 +2,7 @@
 We need to develop requirements for the future development of the extension. This development will be based on the current code.
 
 # Budget
-200$ initialy. Can be increased in future.
+**200$** initialy. Can be increased in future.
 May be increased in the future
 
 # How to earn money?
@@ -18,6 +18,7 @@ https://github.com/bots-business/Bots.Business.VSCode/issues/new
 # Important.
 - work may not be accepted without explanation
 - all task have amount in USD. After accepting the task, you will receive this money
+- we can change USD amount before 17 Martch.  
 
 # How to take a task?
 - Create a empty issue with an appropriate title. (Copy the title from the list below)
