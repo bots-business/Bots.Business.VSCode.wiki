@@ -19,7 +19,8 @@ The description must be in the form of an issue:
 https://github.com/bots-business/Bots.Business.VSCode/issues/new
 
 # Note
-you can use https://www.tablesgenerator.com/markdown_tables for table generations. It is good
+- you can use https://www.tablesgenerator.com/markdown_tables for table generations. It is good
+- you need to provide your telegram nickname
 
 
 # Important.
