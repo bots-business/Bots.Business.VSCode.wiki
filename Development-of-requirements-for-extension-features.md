@@ -14,6 +14,7 @@ This description must contain
 1. short name of the task
 2. full description for development
 3. tests
+4. screenshot (maybe)
 
 The description must be in the form of an issue:
 https://github.com/bots-business/Bots.Business.VSCode/issues/new
@@ -25,6 +26,7 @@ https://github.com/bots-business/Bots.Business.VSCode/issues/new
 
 # Important.
 - work may not be accepted without explanation
+- you need to make description fixing after BB Admin comments
 - all task have amount in USD. After accepting the task, you will receive this money
 - we can change USD amount before 17 Martch.
 - see good task description [here](https://github.com/bots-business/Bots.Business.VSCode/issues/2)
